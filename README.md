@@ -57,7 +57,6 @@ This repository is designed to help achieve the following goals:
 - Work with **external APIs and data**
 - Build **real-world Python applications**
 - Prepare for advanced fields such as:
-
   - Data Science
   - Machine Learning
   - Backend Development
